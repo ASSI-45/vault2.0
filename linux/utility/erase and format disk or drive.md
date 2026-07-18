@@ -10,7 +10,7 @@ Note!: Do not mess the first step up.
 ## Format the drive/disk
 
 ```
-/home/assi# dd if=/dev/zero of=/dev/sdb bs=1024k count=2048
+dd if=/dev/zero of=/dev/sdb bs=1024k count=2048
 ```
 
 1. **`/home/assi#`**  
