@@ -41,12 +41,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "linux/utility/flasing an iso.md",
-                "mode": "preview",
+                "file": "networking/cisco networking/basics course/module 1/2 Clients and servers.md",
+                "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "flasing an iso"
+              "title": "2 Clients and servers"
             }
           }
         ],
@@ -70,7 +70,9 @@
               "type": "file-explorer",
               "state": {
                 "sortOrder": "alphabetical",
-                "autoReveal": false
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
               },
               "icon": "lucide-folder-closed",
               "title": "Files"
@@ -201,8 +203,15 @@
   },
   "active": "91ad4fcc1d99db77",
   "lastOpenFiles": [
-    "linux/utility/erase and format disk or drive.md",
+    "networking/cisco networking/basics course/module 1/1 Communication in an connected world.md",
+    "networking/cisco networking/basics course/module 1/2 Clients and servers.md",
+    "networking/local vs directed broadcast.md",
+    "networking/cisco networking/basics course/module 1",
+    "networking/cisco networking/basics course",
+    "networking/cisco networking/basics",
+    "networking/cisco networking",
     "linux/utility/flasing an iso.md",
+    "linux/utility/erase and format disk or drive.md",
     "linux/utility/Netcat.md",
     "linux/utility/enable MT7612U on debian 13.md",
     "pragramming/arm-asm/assembler package.md",
@@ -230,13 +239,6 @@
     "pragramming/c/std libs/stdio/Get file size.md",
     "pragramming/c/books/modern C 3rd edition/level 1 - notes.md",
     "pragramming/c/books/modern C 3rd edition/Level 0 - notes.md",
-    "pragramming/c/books/modern C 3rd edition/Untitled",
-    "pragramming/c/std libs/stdio",
-    "pragramming/c/std libs",
-    "pragramming/elixer/Phoenix",
-    "pragramming/c/books/modern C 3rd edition/level 3 - notes.md",
-    "pragramming/elixer/programming elixir 1.6/part1 - conventional prgramming/5. Anonymous Functions.md",
-    "pragramming/elixer/programming elixir 1.6/part1 - conventional prgramming/1. pattern matching.md",
     "pictures/2025-12-23_08-27-58_2xDec.png",
     "pictures/2025-12-12_09-23-26_5xDec.png",
     "pictures/2025-12-10_11-27-55_3xDec.png",
