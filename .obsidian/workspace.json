@@ -41,12 +41,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "networking/cisco networking/basics course/module 1/2 Clients and servers.md",
+                "file": "pragramming/arm-asm/assembler package and compiling.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "2 Clients and servers"
+              "title": "assembler package and compiling"
             }
           }
         ],
@@ -203,8 +203,8 @@
   },
   "active": "91ad4fcc1d99db77",
   "lastOpenFiles": [
-    "networking/cisco networking/basics course/module 1/1 Communication in an connected world.md",
     "networking/cisco networking/basics course/module 1/2 Clients and servers.md",
+    "networking/cisco networking/basics course/module 1/1 Communication in an connected world.md",
     "networking/local vs directed broadcast.md",
     "networking/cisco networking/basics course/module 1",
     "networking/cisco networking/basics course",
@@ -214,7 +214,7 @@
     "linux/utility/erase and format disk or drive.md",
     "linux/utility/Netcat.md",
     "linux/utility/enable MT7612U on debian 13.md",
-    "pragramming/arm-asm/assembler package.md",
+    "pragramming/arm-asm/assembler package and compiling.md",
     "pragramming/stm32/stm32 blue pill/setup for stlink-v2 and blue pill.md",
     "pragramming/arm-asm",
     "pragramming/avr/c/packages, make file, avr lib and .clangd file.md",
